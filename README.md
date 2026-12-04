@@ -14,7 +14,7 @@ Support page for apps and plugins by KNAK.
 | [DuckingReverb](https://github.com/kennak/app-support/blob/main/duckingreverb)       | macOS / iOS | AUv3 Effect   |
 | [GateReverb](https://github.com/kennak/app-support/blob/main/gatereverb)             | macOS / iOS | AUv3 Effect   |
 | [ReverseDelay](https://github.com/kennak/app-support/blob/main/reversedelay)         | macOS / iOS | AUv3 Effect   |
-| [EarlyReflection](https://github.com/kennak/app-support/blob/main/earlyreflection)   | macOS / iOS | AUv3 Effect   |
+| [EarlyReflection](https://github.com/kennak/app-support/blob/main/EarlyReflection)   | macOS / iOS | AUv3 Effect   |
 | [SlideShow - KNAK](https://github.com/kennak/app-support/blob/main/slideshow-knak)   | iOS         | Photo & Video |
 
 ---
