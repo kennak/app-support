@@ -1,0 +1,33 @@
+# KNAK App & Plugin Support
+
+Support page for apps and plugins by KNAK.
+
+---
+
+## Apps & Plugins
+
+| Name                                                                                | Platform    | Type          |
+| ------------------------------------------------------------------------------------ | ----------- | ------------- |
+| [Simple Chorus](https://github.com/kennak/app-support/blob/main/simple-chorus)       | macOS / iOS | AUv3 Effect   |
+| [Simple Spread](https://github.com/kennak/app-support/blob/main/simple-spread)       | macOS / iOS | AUv3 Effect   |
+| [Trem-N-Verb](https://github.com/kennak/app-support/blob/main/trem-n-verb)           | macOS / iOS | AUv3 Effect   |
+| [DuckingReverb](https://github.com/kennak/app-support/blob/main/duckingreverb)       | macOS / iOS | AUv3 Effect   |
+| [GateReverb](https://github.com/kennak/app-support/blob/main/gatereverb)             | macOS / iOS | AUv3 Effect   |
+| [ReverseDelay](https://github.com/kennak/app-support/blob/main/reversedelay)         | macOS / iOS | AUv3 Effect   |
+| [SlideShow - KNAK](https://github.com/kennak/app-support/blob/main/slideshow-knak)   | iOS         | Photo & Video |
+
+---
+
+## Contact
+
+For support and inquiries, please contact us at:
+
+**<contact@knaka.net>**
+
+---
+
+## お問い合わせ
+
+お問い合わせはこちらまでメールをお送りください：
+
+**<contact@knaka.net>**
