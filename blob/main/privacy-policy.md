@@ -2,7 +2,7 @@
 
 **KNAK**
 
-Last updated: June 2026
+Last updated: December 2026
 
 ---
 
@@ -22,6 +22,14 @@ Our apps and plugins do not collect, store, transmit, or share any personal info
 ### Audio Data
 
 All audio processing is performed entirely on your device. Audio data is never transmitted outside of your device.
+
+### Microphone Access and Recordings
+
+Apps with a recording feature use the microphone only to record audio at your request. Recordings and mixdown files are stored on your device inside the app's storage and are never transmitted by the app. They leave your device only when you export or share them yourself (for example, through the share sheet or the Files app), and the destination is then under your control. Recordings are deleted when you delete them in the app or uninstall the app. They may be included in your device backups (for example, iCloud Backup) according to your device settings.
+
+### Third-Party Audio Plug-ins
+
+Apps that host Audio Unit extensions (AUv3) let you load plug-ins from other developers. How those plug-ins handle data is governed by their own developers' policies, not by this policy.
 
 ### Photo Library Access
 
@@ -51,6 +59,14 @@ If you have any questions about this privacy policy, please contact us at:
 ### オーディオデータについて
 
 全てのオーディオ処理はお使いのデバイス上でのみ行われます。オーディオデータがデバイス外に送信されることは一切ありません。
+
+### マイクの使用と録音データについて
+
+録音機能を持つアプリは、お客様の操作による録音のためにのみマイクを使用します。録音ファイルやミックスダウンファイルは、お使いのデバイス内のアプリの保存領域に保存され、アプリから送信されることはありません。お客様ご自身が共有機能やファイルAppなどで書き出した場合に限りデバイス外に出ますが、その送信先はお客様の管理下となります。録音データは、アプリ内で削除するか、アプリを削除すると消去されます。なお、デバイスの設定によっては、デバイスのバックアップ（iCloudバックアップなど）に含まれる場合があります。
+
+### サードパーティ製プラグインについて
+
+Audio Unit拡張（AUv3）をホストするアプリでは、他の開発者が提供するプラグインを読み込めます。それらのプラグインによるデータの取り扱いは、各開発者のポリシーに従い、本ポリシーの対象外です。
 
 ### フォトライブラリについて
 

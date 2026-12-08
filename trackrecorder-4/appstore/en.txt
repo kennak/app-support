@@ -1,0 +1,27 @@
+=== Promotional Text (max 170) ===
+A simple 4-track recorder for iPhone and iPad. Overdub, edit regions with fades, load AUv3 effects, and mix down to WAV. Everything stays on your device.
+
+=== Description (max 4000) ===
+Record, overdub, edit and mix down — all on your iPhone or iPad.
+
+This is the 4-track edition of the simple multitrack recorder: 4 tracks and 3 AUv3 effect insert slots.
+
+FEATURES
+• 4 tracks: record and overdub while listening to what you have already recorded
+• AUv3 insert effects: load Audio Unit effects from other developers (3 insert slots)
+• Region editing: select regions on the waveform and set fade-in / fade-out
+• Mixdown export: 32-bit float, 24-bit, or 16-bit (with dither) WAV
+• Sample rate: 44.1 kHz, 48 kHz, or 96 kHz
+• Bluetooth output: play back through Bluetooth headphones; the delay is compensated automatically when overdubbing
+• Dark, easy-to-read interface (English / Japanese)
+
+PRIVACY
+All audio is processed and stored on your device. The app does not collect data or send anything to external servers. Files leave your device only when you export or share them.
+
+NOTES
+• Bluetooth output has a large delay that may vary. For precise timing, use wired headphones or the manual latency adjustment. The Bluetooth headset microphone is not used.
+• You are responsible for recording lawfully, including obtaining any required consent.
+• Please test before important sessions; recording can fail due to low storage, interruptions, or device or OS issues.
+• Third-party AUv3 plug-ins are made by other developers and are outside the scope of this app's support.
+
+Support: contact@knaka.net

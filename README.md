@@ -16,6 +16,8 @@ Support page for apps and plugins by KNAK.
 | [ReverseDelay](https://github.com/kennak/app-support/blob/main/reversedelay)         | macOS / iOS | AUv3 Effect   |
 | [EarlyReflection](https://github.com/kennak/app-support/blob/main/EarlyReflection)   | macOS / iOS | AUv3 Effect   |
 | [SlideShow - KNAK](https://github.com/kennak/app-support/blob/main/slideshow-knak)   | iOS         | Photo & Video |
+| [TrackRecorder 4-Track](https://github.com/kennak/app-support/blob/main/trackrecorder-4) | iOS         | Multitrack Recorder |
+| [TrackRecorder 2-Track](https://github.com/kennak/app-support/blob/main/trackrecorder-2) | iOS         | Multitrack Recorder |
 
 ---
 
