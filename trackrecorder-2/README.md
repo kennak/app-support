@@ -1,4 +1,4 @@
-# TrackRecorder 2-Track
+# TrackRecorder-2tr
 
 2-track multitrack recorder for iPhone and iPad
 
@@ -8,7 +8,7 @@
 
 ### Overview
 
-TrackRecorder 2-Track is a simple multitrack recorder with 2 tracks and 1 AUv3 effect insert slot. Record, overdub, edit regions, and mix down to a stereo file, all on your device.
+TrackRecorder-2tr is a simple multitrack recorder with 2 tracks and 1 AUv3 effect insert slot. Record, overdub, edit regions, and mix down to a stereo file, all on your device.
 
 ### Features
 
@@ -47,7 +47,7 @@ For support and inquiries:
 
 ### 概要
 
-TrackRecorder 2-Trackは、2トラックとAUv3エフェクトのインサート枠1つを備えた、シンプルなマルチトラックレコーダーです。録音、重ね録り、リージョン編集、ステレオファイルへのミックスダウンまでを、すべてデバイス上で行えます。
+TrackRecorder-2trは、2トラックとAUv3エフェクトのインサート枠1つを備えた、シンプルなマルチトラックレコーダーです。録音、重ね録り、リージョン編集、ステレオファイルへのミックスダウンまでを、すべてデバイス上で行えます。
 
 ### 機能
 

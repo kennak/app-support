@@ -1,4 +1,4 @@
-# TrackRecorder 4-Track
+# TrackRecorder-4
 
 4-track multitrack recorder for iPhone and iPad
 
@@ -8,7 +8,7 @@
 
 ### Overview
 
-TrackRecorder 4-Track is a simple multitrack recorder with 4 tracks and 3 AUv3 effect insert slots. Record, overdub, edit regions, and mix down to a stereo file, all on your device.
+TrackRecorder-4 is a simple multitrack recorder with 4 tracks and 3 AUv3 effect insert slots. Record, overdub, edit regions, and mix down to a stereo file, all on your device.
 
 ### Features
 
@@ -47,7 +47,7 @@ For support and inquiries:
 
 ### 概要
 
-TrackRecorder 4-Trackは、4トラックとAUv3エフェクトのインサート枠3つを備えた、シンプルなマルチトラックレコーダーです。録音、重ね録り、リージョン編集、ステレオファイルへのミックスダウンまでを、すべてデバイス上で行えます。
+TrackRecorder-4は、4トラックとAUv3エフェクトのインサート枠3つを備えた、シンプルなマルチトラックレコーダーです。録音、重ね録り、リージョン編集、ステレオファイルへのミックスダウンまでを、すべてデバイス上で行えます。
 
 ### 機能
 
