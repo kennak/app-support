@@ -1,0 +1,28 @@
+=== Promotional Text (max 170) ===
+A simple noise gate for guitar, vocals and more. Four knobs — Low Cut, Threshold, Decay and Reduction — clean up hiss and hum between notes. AUv3 for macOS and iOS.
+
+=== Description (max 4000) ===
+Remove hiss, hum and amp noise between notes — with just four knobs.
+
+SimpleNoiseGate is an AUv3 noise gate effect for macOS and iOS. Its layout follows the noise gate pedals guitarists know, so you can get a clean result in seconds: set the threshold, choose how quickly the sound fades out, and decide how much of the noise floor to keep.
+
+FEATURES
+• LOW CUT: OFF / 50 / 80 / 160 / 300 Hz high-pass filter before the gate, so low-frequency hum and rumble do not open the gate
+• THRESHOLD: -55 to -2 dB, with a 1 dB hysteresis that prevents chattering around the threshold
+• DECAY: 1 to 5000 ms, from a tight cut to a natural fade that lets notes ring out
+• REDUCTION: -inf to -6 dB, from complete muting to gentle noise reduction
+• Fast 3 ms attack and short hold that keep the start of every note intact
+• Stereo-linked detection: both channels receive the same gain, so the stereo image stays stable
+• Works with guitar, bass, vocals, drums and any track with noise between phrases
+• AUv3 compatible: Logic Pro, GarageBand and other AUv3 hosts
+• The app itself includes a simple audio file player for trying the effect
+
+PRIVACY
+All audio is processed on your device. The app does not collect data or send anything to external servers.
+
+NOTES
+• Supported: macOS 13 or later, iOS 16 or later.
+• A noise gate removes noise only while the gate is closed. Noise mixed into the sound while you are playing is not removed.
+• Please check operation in your host app before important sessions.
+
+Support: contact@knaka.net

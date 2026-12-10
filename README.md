@@ -15,6 +15,7 @@ Support page for apps and plugins by KNAK.
 | [GateReverb](https://github.com/kennak/app-support/blob/main/gatereverb)             | macOS / iOS | AUv3 Effect   |
 | [ReverseDelay](https://github.com/kennak/app-support/blob/main/reversedelay)         | macOS / iOS | AUv3 Effect   |
 | [EarlyReflection](https://github.com/kennak/app-support/blob/main/EarlyReflection)   | macOS / iOS | AUv3 Effect   |
+| [SimpleNoiseGate](https://github.com/kennak/app-support/blob/main/simple-noisegate)  | macOS / iOS | AUv3 Effect   |
 | [SlideShow - KNAK](https://github.com/kennak/app-support/blob/main/slideshow-knak)   | iOS         | Photo & Video |
 | [TrackRecorder-4](https://github.com/kennak/app-support/blob/main/trackrecorder-4) | iOS         | Multitrack Recorder |
 | [TrackRecorder-2tr](https://github.com/kennak/app-support/blob/main/trackrecorder-2) | iOS         | Multitrack Recorder |
