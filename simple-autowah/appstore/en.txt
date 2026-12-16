@@ -1,0 +1,36 @@
+=== Subtitle (max 30) ===
+Dynamic stereo auto wah
+
+=== Keywords (max 100) ===
+autowah,wah,filter,envelope,LFO,stereo,AUv3,effect,plugin,guitar,bass,synth,keyboard,funk,sweep
+
+=== Promotional Text (max 170) ===
+A simple auto wah: set the range, speed and stereo phase, and an LFO sweep opens up with the level of your playing. AUv3 effect for macOS and iOS.
+
+=== Description (max 4000) ===
+A wah that opens up as you play — with just five controls.
+
+SimpleAutoWah is an AUv3 stereo auto wah effect for macOS and iOS. An LFO sweeps the filter, and an envelope follower ties the depth of that sweep to the level of your playing. The wah opens up gradually as sound comes in and settles back as it fades.
+
+FEATURES
+• WahBottom / WahTop: set the lower and upper ends of the sweep
+• LFO Rate: 0.02 to 20 Hz, from a slow swell to a fast quiver
+• LFO Phase: -180, -90 or 0, from both channels moving together to a wide alternating sweep
+• DryWet: balance the original sound and the wah
+• Sweep depth that follows the input level
+• The same settings give the same wah frequencies across sample rates
+• Accepts mono and stereo input, with stereo output
+• Works with guitar, bass, electric piano, clavinet, synths and more
+• AUv3 compatible: Logic Pro, GarageBand and other AUv3 hosts
+• The app itself includes a simple audio file player for trying the effect
+
+PRIVACY
+All audio is processed on your device. The app does not collect data or send anything to external servers.
+
+NOTES
+• Supported: macOS 13.5 or later, iOS 15.5 or later.
+• The wah depth depends on the input level. If the effect sounds shallow, raise the input level.
+• The stereo movement needs stereo output. Please listen on stereo speakers or headphones.
+• Please check operation in your host app before important sessions.
+
+Support: contact@knaka.net
