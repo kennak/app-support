@@ -1,0 +1,40 @@
+=== Subtitle (max 30) ===
+Simple stereo flanger
+
+=== Keywords (max 100) ===
+flanger,flange,comb,jet,sweep,LFO,feedback,stereo,AUv3,effect,plugin,guitar,synth,drums,modulation
+
+=== Promotional Text (max 170) ===
+A simple stereo flanger with six main controls, tempo sync and nine presets, from a classic sweep to a jet-like whoosh. AUv3 effect for macOS and iOS.
+
+=== Description (max 4000) ===
+A flanger that gets to the sound quickly — six controls, tempo sync and nine presets.
+
+SimpleFlanger is an AUv3 stereo flanger effect for macOS and iOS. A short delay is swept by an LFO and fed back into itself, giving the classic swirling, jet-like sweep. Set the speed, the width, where it sweeps around, and how much it resonates.
+
+FEATURES
+• Rate: 0.05 to 10 Hz, from a slow swell to a fast wobble
+• Depth: the width of the sweep. At 0 % you get a fixed comb filter
+• Manual: the delay time the sweep moves around, from 0.1 to 10 ms. Changing Depth does not move the center of the sweep
+• Feedback: -95 to +95 %. Raise it for stronger resonance, or go negative for a hollow, metallic tone
+• Stereo: 0, 90 or 180 degrees of phase difference between left and right
+• Mix: balance the original sound and the flanged sound
+• SYNC and Note: follow the host tempo and song position, with 19 note values from 8 bars to a sixteenth-note triplet
+• 9 presets: Default, Classic Sweep, Jet Flyby, Subtle Chorus, Metallic Robot, Wide Stereo, Slow Ocean, Auto-Wah Fast and Static Comb
+• Delay times are set in milliseconds, so the sound stays the same across sample rates
+• Accepts mono and stereo input, with stereo output
+• Works with guitar, bass, drums, keyboards, synths and more
+• AUv3 compatible: Logic Pro, GarageBand and other AUv3 hosts
+• The app itself includes a simple audio file player for trying the effect
+
+PRIVACY
+All audio is processed on your device. The app does not collect data or send anything to external servers.
+
+NOTES
+• Supported: macOS 13.5 or later, iOS 15.5 or later.
+• High Feedback settings emphasize resonance. If the sound gets loud, lower the level of the track.
+• The stereo movement needs stereo output. Please listen on stereo speakers or headphones.
+• When the host does not provide a tempo, SYNC uses 120 BPM.
+• Please check operation in your host app before important sessions.
+
+Support: contact@knaka.net
