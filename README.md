@@ -19,6 +19,7 @@ Support page for apps and plugins by KNAK.
 | [SimpleAutoPan](https://github.com/kennak/app-support/blob/main/simple-autopan)     | macOS / iOS | AUv3 Effect   |
 | [SimpleAutoWah](https://github.com/kennak/app-support/blob/main/simple-autowah)     | macOS / iOS | AUv3 Effect   |
 | [SimpleFlanger](https://github.com/kennak/app-support/blob/main/simple-flanger)     | macOS / iOS | AUv3 Effect   |
+| [SimplePhaser](https://github.com/kennak/app-support/blob/main/simple-phaser)     | macOS / iOS | AUv3 Effect   |
 | [SlideShow - KNAK](https://github.com/kennak/app-support/blob/main/slideshow-knak)   | iOS         | Photo & Video |
 | [TrackRecorder-4](https://github.com/kennak/app-support/blob/main/trackrecorder-4) | iOS         | Multitrack Recorder |
 | [TrackRecorder-2tr](https://github.com/kennak/app-support/blob/main/trackrecorder-2) | iOS         | Multitrack Recorder |
