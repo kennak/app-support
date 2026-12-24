@@ -19,7 +19,7 @@ FEATURES
 • LFO Rate: 0.02 to 20 Hz, from a slow swell to a fast quiver (Env+LFO mode)
 • LFO Phase: -180, -90 or 0, from both channels moving together to a wide alternating sweep (Env+LFO mode)
 • DryWet: balance the original sound and the wah
-• 5 presets: Default, Touch Soft, Touch Medium, Touch Hard and Slow Wah, chosen with the < > buttons or from the host's preset list
+• 5 presets: Default, Touch Soft, Touch Medium, Touch Hard and Slow Wah, chosen with the arrow buttons at the top left or from the host's preset list
 • The same settings give the same wah frequencies across sample rates
 • Accepts mono and stereo input, with stereo output
 • Works with guitar, bass, electric piano, clavinet, synths and more

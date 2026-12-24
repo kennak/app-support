@@ -19,7 +19,7 @@ SimpleAutoWahは、macOS/iOS対応のAUv3ステレオオートワウエフェク
 • LFO Rate：0.02〜20 Hz。ゆったりしたうねりから、細かく震える速さまで（Env+LFOモード）
 • LFO Phase：-180 / -90 / 0 の3択。左右一緒の動きから、左右互い違いの広がりまで（Env+LFOモード）
 • DryWet：原音とワウ音のバランスを調整
-• 5つのプリセット：Default、Touch Soft、Touch Medium、Touch Hard、Slow Wah。< > ボタン、またはホストのプリセット一覧から選択
+• 5つのプリセット：Default、Touch Soft、Touch Medium、Touch Hard、Slow Wah。左上の矢印ボタン、またはホストのプリセット一覧から選択
 • 対応するサンプルレートの違いによらず、同じ設定で同じ周波数のワウ
 • モノラル/ステレオ入力に対応し、ステレオで出力
 • ギター、ベース、エレクトリックピアノ、クラビネット、シンセなどに
