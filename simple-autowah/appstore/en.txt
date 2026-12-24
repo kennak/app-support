@@ -2,22 +2,24 @@
 Dynamic stereo auto wah
 
 === Keywords (max 100) ===
-autowah,wah,filter,envelope,LFO,stereo,AUv3,effect,plugin,guitar,bass,synth,keyboard,funk,sweep
+autowah,wah,filter,envelope,LFO,stereo,AUv3,effect,plugin,guitar,bass,synth,keyboard,funk,preset
 
 === Promotional Text (max 170) ===
-A simple auto wah: set the range, speed and stereo phase, and an LFO sweep opens up with the level of your playing. AUv3 effect for macOS and iOS.
+A simple auto wah that follows your touch. Choose Env or Env+LFO, set the range and sensitivity, or start from one of five presets. AUv3 effect for macOS and iOS.
 
 === Description (max 4000) ===
-A wah that opens up as you play — with just five controls.
+A wah that opens up as you play — two modes, a sensitivity control and five presets.
 
-SimpleAutoWah is an AUv3 stereo auto wah effect for macOS and iOS. An LFO sweeps the filter, and an envelope follower ties the depth of that sweep to the level of your playing. The wah opens up gradually as sound comes in and settles back as it fades.
+SimpleAutoWah is an AUv3 stereo auto wah effect for macOS and iOS. In Env mode, the level of your playing alone moves the wah: it opens when you play harder and closes as the sound fades. In Env+LFO mode, an LFO sweeps the filter and an envelope follower ties the depth of that sweep to the level of your playing, so the wah opens up gradually as sound comes in and settles back as it fades.
 
 FEATURES
-• WahBottom / WahTop: set the lower and upper ends of the sweep
-• LFO Rate: 0.02 to 20 Hz, from a slow swell to a fast quiver
-• LFO Phase: -180, -90 or 0, from both channels moving together to a wide alternating sweep
+• Mode: Env for a touch-sensitive wah that follows each note, or Env+LFO for a sweeping wah whose depth follows your playing
+• WahBottom / WahTop: set the lower and upper ends of the wah
+• Env Sens.: -30 to +10 dB of gain in front of the level detection. Raise it to open the wah with quiet playing, or lower it for loud or sustained sources
+• LFO Rate: 0.02 to 20 Hz, from a slow swell to a fast quiver (Env+LFO mode)
+• LFO Phase: -180, -90 or 0, from both channels moving together to a wide alternating sweep (Env+LFO mode)
 • DryWet: balance the original sound and the wah
-• Sweep depth that follows the input level
+• 5 presets: Default, Touch Soft, Touch Medium, Touch Hard and Slow Wah, chosen with the < > buttons or from the host's preset list
 • The same settings give the same wah frequencies across sample rates
 • Accepts mono and stereo input, with stereo output
 • Works with guitar, bass, electric piano, clavinet, synths and more
@@ -29,8 +31,10 @@ All audio is processed on your device. The app does not collect data or send any
 
 NOTES
 • Supported: macOS 13.5 or later, iOS 15.5 or later.
-• The wah depth depends on the input level. If the effect sounds shallow, raise the input level.
-• The stereo movement needs stereo output. Please listen on stereo speakers or headphones.
+• The wah depth depends on the input level. If the effect sounds shallow, raise the input level or raise Env Sens.
+• In Env mode, LFO Rate and LFO Phase are not used, and the left and right channels move together.
+• Touch Soft, Touch Medium and Touch Hard differ only in Env Sens. Choose by the level of your input.
+• The stereo movement of Env+LFO mode needs stereo output. Please listen on stereo speakers or headphones.
 • Please check operation in your host app before important sessions.
 
 Support: contact@knaka.net
