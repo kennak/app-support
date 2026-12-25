@@ -1,0 +1,37 @@
+=== Subtitle (max 30) ===
+Analog + FM synth bass
+
+=== Keywords (max 100) ===
+bass,synth,synthesizer,analog,FM,AUv3,instrument,plugin,sub,MIDI,mono,daw,electronic,music,producer
+
+=== Promotional Text (max 170) ===
+A synth bass that blends analog modeling and FM. Pick one of 48 presets and make it yours with a few controls. Standalone app and AUv3 instrument for macOS and iOS.
+
+=== Description (max 4000) ===
+Blend analog weight with FM definition, and get to your bass sound quickly.
+
+SimpleBlendBass is a bass synthesizer that mixes an analog modeling synth with a 3-operator FM synth. Pick one of 48 presets, then adjust the sound with a small set of controls. Set the level of each synth, swap the FM program and change the analog oscillators to make your own combinations.
+
+FEATURES
+• 48 presets: 16 each of Analog, FM and Mix
+• Analog synth: 3 oscillators with 5 waveforms, mixer overdrive and feedback, ladder filter and drive
+• FM synth: 3 operators and 140 FM programs, listed by category with number and name
+• Adjust the level of each operator and how velocity changes the modulation
+• Analog Level and FM Level: set the two synths independently
+• Glide: slide smoothly from note to note
+• LFO: vibrato, plus cyclic pitch and filter movement
+• Responds to pitch bend, modulation wheel and sustain pedal
+• The standalone app has an on-screen keyboard, and you can also play from a MIDI keyboard
+• AUv3 instrument: Logic Pro, GarageBand and other AUv3 hosts
+
+PRIVACY
+All sound is generated on your device. The app does not collect data or send anything to external servers.
+
+NOTES
+• Supported: macOS 13.5 or later, iOS 15.5 or later.
+• Most presets are monophonic. Mix "Poly Keys Bass" is polyphonic, with up to 8 voices.
+• The output is mono. On a stereo track the same signal is sent to left and right.
+• Low notes can be hard to hear on small speakers. Headphones or speakers with good bass are recommended.
+• Please check operation in your host app before important sessions.
+
+Support: contact@knaka.net
