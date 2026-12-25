@@ -21,7 +21,7 @@ Choose a preset from the list at the top, or step through them with the `<` `>` 
 | FM | Rubber, Growl, Solid, Click, EPiano Bass, Electric, Finger, Slap, Clav, Mallet, Brassy, Organ, Pizz, Hollow, Reed, Vowel |
 | Mix | Rubber Saw, Attack Layer, Growl Square, Solid Sub, Slap Synth, Bell Edge, Wide Unison, Poly Keys Bass, Picked, Xylo Sub, Klik House, Thud Boom, Funk Pulse, Drip Square, Hollow Reese, Swell Pad |
 
-A preset also sets how the synth plays, such as mono or polyphonic (up to 8 voices), unison and pitch bend range.
+A preset also sets how the synth plays. Presets are monophonic, except Mix "Poly Keys Bass", which is polyphonic (up to 8 voices). Unison is used by Fat Unison, Reese, Wide Unison and Hollow Reese.
 
 ---
 
@@ -93,7 +93,7 @@ The output is mono. On a stereo track, the same signal is sent to left and right
 | Message | Action |
 |---------|--------|
 | Note On / Off | Play, with velocity |
-| Pitch Bend | Bends the pitch (range set by the preset) |
+| Pitch Bend | Bends the pitch (±2 semitones) |
 | CC1 Modulation Wheel | Adds vibrato |
 | CC64 Sustain | Sustain pedal |
 | CC120 All Sound Off | Stops all sound immediately |
@@ -152,7 +152,7 @@ SimpleBlendBassは、アナログモデリングシンセと3オペレータのF
 | FM | Rubber、Growl、Solid、Click、EPiano Bass、Electric、Finger、Slap、Clav、Mallet、Brassy、Organ、Pizz、Hollow、Reed、Vowel |
 | Mix | Rubber Saw、Attack Layer、Growl Square、Solid Sub、Slap Synth、Bell Edge、Wide Unison、Poly Keys Bass、Picked、Xylo Sub、Klik House、Thud Boom、Funk Pulse、Drip Square、Hollow Reese、Swell Pad |
 
-モノかポリ(最大8声)か、ユニゾン、ピッチベンドの幅といった鳴り方も、プリセットが設定します。
+鳴り方もプリセットが設定します。Mixの「Poly Keys Bass」はポリ(最大8声)、それ以外はモノです。Fat Unison、Reese、Wide Unison、Hollow Reeseはユニゾンで鳴ります。
 
 ---
 
@@ -224,7 +224,7 @@ OSC ×3 ──→ ミキサー(Over Drive)──→ ラダーフィルター ─
 | メッセージ | 動作 |
 |-----------|------|
 | Note On / Off | 発音(ベロシティ対応) |
-| Pitch Bend | 音程を曲げる(幅はプリセットで設定) |
+| Pitch Bend | 音程を曲げる(±2半音) |
 | CC1 モジュレーションホイール | ビブラートを加える |
 | CC64 サスティン | サスティンペダル |
 | CC120 All Sound Off | すべての音をすぐに止める |
